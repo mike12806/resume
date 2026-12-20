@@ -7,7 +7,7 @@ on:
 
 env:
   PAGES_PROJECT: resume
-  WRANGLER_VERSION: "4.175.0"
+  WRANGLER_VERSION: "4.176.0"
 
 jobs:
   deploy:
